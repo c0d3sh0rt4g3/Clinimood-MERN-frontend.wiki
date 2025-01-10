@@ -1,4 +1,3 @@
-# NodeJS investigation
 ## Introduction
 I started reading the [nodeJS official documentation](https://nodejs.org/docs/latest/api/) and after an hour or so reading it, I decided to start the [learnyounode step by step tutorial for learning nodeJS](https://github.com/workshopper/learnyounode?tab=readme-ov-file)
 ## fs
