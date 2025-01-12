@@ -27,6 +27,7 @@ app.get('/user/:id', (req, res) => {
 });
 ```
 
+### POST and DELETE Example
 Since there wasn't any tutorial about **POST** and **DELETE** methods so I headed to the [Freecodecamp's node and express tutoial](https://www.youtube.com/watch?v=1hpc70_OoAg) whre those methods are explained with examples in an intuitive way, here's an example:
 
 ```js
