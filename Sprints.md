@@ -1,3 +1,4 @@
+In this page, we'll be documenting all our process working through each sprint of out project 
 ## Sprint 1
 In that ****first sprint**** we just learned about the technologies we were going to use in our project, it has been a **short sprint** where no mayor issues happened during it, the only programming that occurred during this sprint was for testing things we were learning but no files apart from the **blank react project** have been added.
 
