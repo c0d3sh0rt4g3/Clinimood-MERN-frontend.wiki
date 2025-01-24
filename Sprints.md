@@ -1,5 +1,8 @@
 ## Sprint 1
-In that ****first sprint**** we just learned about the technologies we were going to use in our project, it has been a **short sprint** where no mayor issues happened during it, the only programming that occurred during this sprint was for testing things we were learning but no files apart from the **blank react project** have been added
+In that ****first sprint**** we just learned about the technologies we were going to use in our project, it has been a **short sprint** where no mayor issues happened during it, the only programming that occurred during this sprint was for testing things we were learning but no files apart from the **blank react project** have been added.
 
 ## Sprint 2
-In this sprint we made our first steps on the **front-end**, making the **basic structures** of login, register, contact, medical history and appointment pages with **no functionality**, talking about the **back-end**, the first version of it was made with all its tables and all its endpoints
+In this sprint we made our first steps on the **front-end**, making the **basic structures** of login, register, contact, medical history and appointment pages with **no functionality**, talking about the **back-end**, the first version of it was made with all its tables and all its endpoints, the only big issues we faced on this sprint were some **minor issues** related to **handling ports and calls** in the **back-end**.
+
+## Sprint 3
+In this sprint we connected to the **front-end** all the pages that were made on the **second sprint** giving it **functionalities** that way, we also created the admin page with its functionality connecting it with the **back-end** and the doctors page with functionality connected to the **back-end** as well, on last instance, we deployed our **back-end using render**, we didn't face **any problems** during this sprint.
